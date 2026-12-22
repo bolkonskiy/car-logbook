@@ -1,0 +1,22 @@
+# По умолчанию в историю попадают только правила, заметки и код шаблона.
+*
+!*/
+!*.md
+!/.gitignore
+!/.cursor/rules/*.mdc
+!/tools/*.py
+!/tools/template.sha256
+!/library/tools/*.py
+!/tests/test_*.py
+
+# Исходники измерений, документы, изображения, локальные индексы и настройки.
+private/
+.venv/
+.env*/
+__pycache__/
+.cache/
+node_modules/
+.vscode/
+.idea/
+.DS_Store
+*.local.md
